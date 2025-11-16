@@ -1,0 +1,12 @@
+version: "3.9"
+
+
+services:
+  site:
+    build:
+      context: ./nginx
+      dockerfile: Dockerfile
+    image: app-simples:1.0
+    container_name: app-simples
+    ports:
+      - "8081:5000"
